@@ -18,20 +18,17 @@ body {
     animation: bgFade 2s ease forwards;
 }
 
-/* background fade */
 @keyframes bgFade {
     0% { background-color: black; }
     100% { background-color: #1a0000; }
 }
 
-/* image zoom faster */
 #image {
     width: 80px;
     opacity: 0;
     animation: zoom 5s ease forwards;
 }
 
-/* zoom animation */
 @keyframes zoom {
     0% {
         transform: scale(0.2);
@@ -43,7 +40,6 @@ body {
     }
 }
 
-/* text */
 #text {
     position: absolute;
     top: 65%;
@@ -53,7 +49,6 @@ body {
     animation-delay: 4.5s;
 }
 
-/* text fade */
 @keyframes showText {
     from { opacity: 0; }
     to { opacity: 1; }
@@ -74,12 +69,14 @@ body {
 
 <body>
 
-<img id="image" src="hans.webp">
+<img id="image" src="./hans.WEBP">
 
 <div id="text">
     <div id="line1">i hope this makes your day better twin ❤️</div>
     <div id="line2">DONT GET TURNED ON TOO MUCH</div>
 </div>
 
+</body>
+</html>
 </body>
 </html>
