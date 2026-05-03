@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️</title>
+
+<style>
+body {
+    margin: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    overflow: hidden;
+    animation: bgFade 2s ease forwards;
+}
+
+/* background fade */
+@keyframes bgFade {
+    0% { background-color: black; }
+    100% { background-color: #1a0000; }
+}
+
+/* image zoom faster */
+#image {
+    width: 80px;
+    opacity: 0;
+    animation: zoom 5s ease forwards;
+}
+
+/* zoom animation */
+@keyframes zoom {
+    0% {
+        transform: scale(0.2);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(5);
+        opacity: 1;
+    }
+}
+
+/* text */
+#text {
+    position: absolute;
+    top: 65%;
+    text-align: center;
+    opacity: 0;
+    animation: showText 1.5s ease forwards;
+    animation-delay: 4.5s;
+}
+
+/* text fade */
+@keyframes showText {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+#line1 {
+    color: white;
+    font-size: 28px;
+}
+
+#line2 {
+    color: red;
+    font-size: 22px;
+    margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<img id="image" src="hans.webp">
+
+<div id="text">
+    <div id="line1">i hope this makes your day better twin ❤️</div>
+    <div id="line2">DONT GET TURNED ON TOO MUCH</div>
+</div>
+
+</body>
+</html>
